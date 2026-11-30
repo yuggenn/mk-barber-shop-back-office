@@ -1,0 +1,6 @@
+{
+  "name": "MK Barber Shop Back Office",
+  "description": "Multi-branch back-office administration, POS ticket ledger, staff rota, and financial reporting system for MK Barber Shop (Setia Prima, Setia Taipan, Setia Indah).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
